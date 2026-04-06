@@ -1,0 +1,8 @@
+venv/
+venv311/
+__pycache__/
+*.pkl
+*.pyc
+data/expenses.csv
+data/results.csv
+.env
